@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Vikas Jaiswal — Java Backend Developer | Spring Boot · REST APIs · JWT · Azure-Certified. 4+ years building enterprise systems across FinTech, Healthcare, EdTech & Logistics."/>
+  <meta property="og:title" content="Vikas Jaiswal — Java Backend Developer"/>
+  <meta property="og:description" content="4+ years building secure, high-performance backend systems. Spring Boot · JWT · AWS · REST APIs."/>
+  <meta property="og:type" content="website"/>
+  <title>Vikas Jaiswal — Java Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ============================================================
+       CURSOR
+  ============================================================ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">[</span>VJ<span class="logo-bracket">]</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link" data-text="about">about</a>
+        <a href="#skills" class="nav-link" data-text="skills">skills</a>
+        <a href="#experience" class="nav-link" data-text="exp">exp</a>
+        <a href="#highlights" class="nav-link" data-text="work">work</a>
+        <a href="#contact" class="nav-link" data-text="contact">contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">about</a>
+    <a href="#skills" class="mobile-link">skills</a>
+    <a href="#experience" class="mobile-link">experience</a>
+    <a href="#highlights" class="mobile-link">highlights</a>
+    <a href="#contact" class="mobile-link">contact</a>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow" data-animate>
+        <span class="dot-pulse"></span>
+        Available for opportunities · Mumbai, India
+      </div>
+
+      <h1 class="hero-name" data-animate>
+        <span class="name-line">Vikas</span>
+        <span class="name-line outline">Jaiswal</span>
+      </h1>
+
+      <div class="hero-role" data-animate>
+        <span class="role-prefix">&lt;</span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="type-cursor">|</span>
+        <span class="role-suffix">/&gt;</span>
+      </div>
+
+      <p class="hero-desc" data-animate>
+        Backend Developer with <strong>4+ years</strong> crafting secure, scalable enterprise systems 
+        across <em>FinTech, Healthcare, EdTech &amp; Logistics</em>. I specialize in 
+        Java 17 · Spring Boot · JWT · REST APIs · AWS.
+      </p>
+
+      <div class="hero-actions" data-animate>
+        <a href="https://www.linkedin.com/in/vikasjaiswall/" target="_blank" rel="noopener" class="btn btn-primary">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="mailto:vikasjaiswal794@gmail.com" class="btn btn-ghost">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          Get in Touch
+        </a>
+        <a href="https://github.com/vikas794" target="_blank" rel="noopener" class="btn btn-icon" title="GitHub">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.61-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.04 1.53 1.04.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.96 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85.004 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.86-2.34 4.71-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-metrics" data-animate>
+        <div class="metric">
+          <span class="metric-num" data-count="4">0</span><span class="metric-unit">+</span>
+          <span class="metric-label">Years Exp</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-num" data-count="15">0</span><span class="metric-unit">+</span>
+          <span class="metric-label">REST APIs</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-num" data-count="40">0</span><span class="metric-unit">%</span>
+          <span class="metric-label">Integration Cut</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-num" data-count="80">0</span><span class="metric-unit">%</span>
+          <span class="metric-label">Manual Effort Cut</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-code-panel" data-animate>
+      <div class="code-window">
+        <div class="code-titlebar">
+          <div class="code-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <span class="code-filename">VikasJaiswal.java</span>
+        </div>
+        <pre class="code-body"><code><span class="c-kw">@RestController</span>
+<span class="c-kw">@RequestMapping</span>(<span class="c-str">"/api/developer"</span>)
+<span class="c-kw">public class</span> <span class="c-cls">VikasJaiswal</span> {
+
+  <span class="c-kw">private final</span> <span class="c-cls">String</span> role <span class="c-op">=</span> <span class="c-str">"Java Backend Dev"</span>;
+  <span class="c-kw">private final</span> <span class="c-cls">int</span>    exp  <span class="c-op">=</span> <span class="c-num">4</span>;
+  <span class="c-kw">private final</span> <span class="c-cls">String</span> city <span class="c-op">=</span> <span class="c-str">"Mumbai 🇮🇳"</span>;
+
+  <span class="c-kw">private final</span> <span class="c-cls">List</span>&lt;<span class="c-cls">String</span>&gt; stack <span class="c-op">=</span> <span class="c-cls">List</span>.of(
+    <span class="c-str">"Java 17"</span>, <span class="c-str">"Spring Boot"</span>,
+    <span class="c-str">"JWT"</span>, <span class="c-str">"OAuth2"</span>, <span class="c-str">"AWS"</span>
+  );
+
+  <span class="c-kw">@GetMapping</span>(<span class="c-str">"/status"</span>)
+  <span class="c-kw">public</span> <span class="c-cls">ResponseEntity</span> status() {
+    <span class="c-kw">return</span> <span class="c-cls">ResponseEntity</span>
+      .ok(<span class="c-str">"Open to Work ✅"</span>);
+  }
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left" data-animate-left>
+          <div class="section-eyebrow">// who I am</div>
+          <h2 class="section-title">A Builder at the Backend</h2>
+          <p class="about-body">
+            I'm a backend-first engineer who's spent 4+ years turning complex business 
+            requirements into clean, maintainable Java systems. My work spans real-time 
+            trading platforms, healthcare data pipelines, payment workflows, and live 
+            video infrastructure — always with a focus on correctness, security, and performance.
+          </p>
+          <p class="about-body">
+            Beyond code, I care about <strong>system design</strong> — how services talk 
+            to each other, where transactions should begin and end, and what fails when 
+            load spikes. I've debugged JPA transaction boundaries at 2 AM. I've replaced 
+            HQL string concatenation with parameterized queries before it became a breach. 
+            That attention to detail is what I bring to every team.
+          </p>
+          <div class="about-badges">
+            <span class="about-badge">🏗️ System Design</span>
+            <span class="about-badge">🔐 Security-first</span>
+            <span class="about-badge">⚡ Performance tuning</span>
+            <span class="about-badge">📐 Clean code</span>
+            <span class="about-badge">🤝 Agile teams</span>
+          </div>
+        </div>
+        <div class="about-right" data-animate-right>
+          <div class="domains-card">
+            <div class="domains-title">Domains worked in</div>
+            <div class="domain-item">
+              <span class="domain-icon">📈</span>
+              <div>
+                <div class="domain-name">FinTech / Algo Trading</div>
+                <div class="domain-desc">Zerodha Kite, real-time market data, trade management</div>
+              </div>
+            </div>
+            <div class="domain-item">
+              <span class="domain-icon">🏥</span>
+              <div>
+                <div class="domain-name">Healthcare</div>
+                <div class="domain-desc">HIPAA-sensitive data, ETL pipelines, SQL performance</div>
+              </div>
+            </div>
+            <div class="domain-item">
+              <span class="domain-icon">📚</span>
+              <div>
+                <div class="domain-name">EdTech</div>
+                <div class="domain-desc">Course management, YouTube API, live video (100MS)</div>
+              </div>
+            </div>
+            <div class="domain-item">
+              <span class="domain-icon">🚛</span>
+              <div>
+                <div class="domain-name">Logistics</div>
+                <div class="domain-desc">GPS attendance, geofencing, dynamic reporting</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS
+  ============================================================ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-eyebrow">// toolbox</div>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-animate>
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap ic-blue">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div class="skill-card-title">Core Backend</div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Java 8+</span><span class="tag">Java 17</span>
+            <span class="tag">Spring Boot</span><span class="tag">Spring MVC</span>
+            <span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span>
+            <span class="tag">REST APIs</span><span class="tag">Webhooks</span>
+            <span class="tag">WebSocket (STOMP)</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-animate>
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap ic-green">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div class="skill-card-title">Security & Auth</div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag tag-accent">Spring Security</span>
+            <span class="tag tag-accent">JWT</span>
+            <span class="tag tag-accent">OAuth2</span>
+            <span class="tag">RBAC</span>
+            <span class="tag">@PreAuthorize</span>
+            <span class="tag">Parameterized Queries</span>
+            <span class="tag">AWS Parameter Store</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-animate>
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap ic-orange">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <div class="skill-card-title">Database</div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">MS SQL Server</span><span class="tag">MySQL</span>
+            <span class="tag">JPA / JPQL</span><span class="tag">Query Optimization</span>
+            <span class="tag">Indexing</span><span class="tag">Stored Procedures</span>
+            <span class="tag">DDD Schema Design</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-animate>
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap ic-cyan">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+            </div>
+            <div class="skill-card-title">Performance</div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Multithreading</span><span class="tag">@Async</span>
+            <span class="tag">Streams API</span><span class="tag">Spring Scheduler</span>
+            <span class="tag">ETL Pipelines</span><span class="tag">Python</span>
+            <span class="tag">Bash</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-animate>
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap ic-purple">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M4.22 4.22l2.12 2.12m11.32 11.32 2.12 2.12M2 12h3m14 0h3M4.22 19.78l2.12-2.12m11.32-11.32 2.12-2.12"/></svg>
+            </div>
+            <div class="skill-card-title">3rd Party SDKs</div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Kite Connect</span><span class="tag">Razorpay</span>
+            <span class="tag">FCM V1</span><span class="tag">WhatsApp API</span>
+            <span class="tag">100MS SDK</span><span class="tag">iText7</span>
+            <span class="tag">YouTube Data API</span><span class="tag">Thymeleaf</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-animate>
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap ic-teal">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 14.5V20h5.5l10-10L14 4.5z"/><path d="M14 4.5 19.5 10"/></svg>
+            </div>
+            <div class="skill-card-title">Cloud & DevOps</div>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">AWS S3</span><span class="tag">CI/CD Pipelines</span>
+            <span class="tag">Maven</span><span class="tag">Git</span>
+            <span class="tag">GitHub</span><span class="tag">Postman</span>
+            <span class="tag">Swagger/OpenAPI</span><span class="tag">Linux CLI</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE
+  ============================================================ -->
+  <section id="experience" class="section exp-section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-eyebrow">// career</div>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="exp-timeline">
+
+        <!-- WEQ -->
+        <div class="exp-item" data-animate>
+          <div class="exp-dot"></div>
+          <div class="exp-card">
+            <div class="exp-card-top">
+              <div>
+                <div class="exp-period">Jul 2025 — Present</div>
+                <h3 class="exp-role">Software Developer</h3>
+                <div class="exp-company">WEQ Technologies · Mumbai</div>
+              </div>
+              <span class="exp-badge current">Current</span>
+            </div>
+            <ul class="exp-list">
+              <li>Engineered Zerodha Kite Connect OAuth integration and real-time market data streaming via WebSocket (STOMP) — supporting thousands of concurrent users on a live trading platform</li>
+              <li>Designed a trade management system covering entry, exit, stop-loss, and bracket orders with Webhook-based real-time sync</li>
+              <li>Implemented granular RBAC using Spring Security <code>@PreAuthorize</code> across 30+ multi-tenant modules</li>
+              <li>Built a multi-channel async notification engine: FCM V1, WhatsApp Business API (Aisensy), and SMTP — zero blocking on request threads via <code>@Async</code></li>
+              <li>Integrated 100MS SDK with per-room JWT token generation; built automated PDF invoices with iText7 + Thymeleaf → AWS S3</li>
+              <li>Replaced legacy HQL string concatenation with parameterized queries — eliminated SQL injection surface across all modules</li>
+              <li>Migrated 30+ modules to Java Time API (<code>LocalDate / LocalDateTime</code>) and standardized IST timezone handling</li>
+            </ul>
+            <div class="exp-tech">
+              <span class="tech">Java 17</span><span class="tech">Spring Boot</span>
+              <span class="tech">Spring Security</span><span class="tech">JWT</span>
+              <span class="tech">Kite Connect SDK</span><span class="tech">WebSocket</span>
+              <span class="tech">iText7</span><span class="tech">AWS S3</span>
+              <span class="tech">FCM V1</span><span class="tech">Razorpay</span>
+              <span class="tech">100MS SDK</span><span class="tech">Angular</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Medify Nexus -->
+        <div class="exp-item" data-animate>
+          <div class="exp-dot"></div>
+          <div class="exp-card">
+            <div class="exp-card-top">
+              <div>
+                <div class="exp-period">Jan 2024 — Jul 2025</div>
+                <h3 class="exp-role">Database Engineer &amp; Backend Developer</h3>
+                <div class="exp-company">Medify Nexus · Mumbai</div>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Built REST APIs secured with Spring Security + JWT for a healthcare platform — reduced external integration time by <strong>40%</strong></li>
+              <li>Boosted API throughput <strong>30%</strong> and cut response latency <strong>150ms</strong> via multithreading and <code>@Async</code></li>
+              <li>Automated ETL pipelines (Python) for health record processing — eliminated <strong>80%</strong> of manual data-handling effort</li>
+              <li>Redesigned MS SQL Server schemas for 10+ modules using DDD principles; indexing strategies doubled report generation speed</li>
+              <li>Enforced header-based auth and externalized runtime configuration for secure, environment-agnostic deployments</li>
+            </ul>
+            <div class="exp-tech">
+              <span class="tech">Spring Security</span><span class="tech">JWT</span>
+              <span class="tech">MS SQL Server</span><span class="tech">ETL / Python</span>
+              <span class="tech">Multithreading</span><span class="tech">@Async</span>
+              <span class="tech">DDD</span><span class="tech">Java 8+</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wipro -->
+        <div class="exp-item" data-animate>
+          <div class="exp-dot"></div>
+          <div class="exp-card">
+            <div class="exp-card-top">
+              <div>
+                <div class="exp-period">Feb 2022 — Jan 2024</div>
+                <h3 class="exp-role">Associate Software Engineer</h3>
+                <div class="exp-company">Wipro Pvt Ltd · Mumbai</div>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Developed and maintained Java/Spring Boot/Hibernate backend services across the full SDLC</li>
+              <li>Delivered 15+ RESTful APIs; rewrote SQL queries and schemas to improve performance by <strong>30%</strong></li>
+              <li>Collaborated in Agile sprints across a 7-person team using Jira and GitHub — peer reviews and design discussions included</li>
+            </ul>
+            <div class="exp-tech">
+              <span class="tech">Java</span><span class="tech">Spring Boot</span>
+              <span class="tech">Hibernate</span><span class="tech">REST APIs</span>
+              <span class="tech">Agile</span><span class="tech">Jira</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HIGHLIGHTS
+  ============================================================ -->
+  <section id="highlights" class="section highlights-section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-eyebrow">// notable work</div>
+        <h2 class="section-title">Key Highlights</h2>
+      </div>
+
+      <div class="highlights-grid">
+
+        <div class="highlight-card" data-animate>
+          <div class="hl-number">01</div>
+          <div class="hl-icon">📈</div>
+          <h3 class="hl-title">FinTech Trading Platform</h3>
+          <p class="hl-desc">Real-time algo-trading backend with Kite Connect OAuth, WebSocket tick broadcast to concurrent users, Razorpay wallet with GST, and automated PDF payout generation stored on S3.</p>
+          <div class="hl-stack">Kite Connect · WebSocket · Razorpay · iText7 · AWS S3</div>
+        </div>
+
+        <div class="highlight-card" data-animate>
+          <div class="hl-number">02</div>
+          <div class="hl-icon">🏥</div>
+          <h3 class="hl-title">Healthcare Data Platform</h3>
+          <p class="hl-desc">High-availability backend for sensitive health records. JWT-secured REST APIs cut integration time 40%. Python ETL pipelines eliminated 80% of manual effort. Async multithreading: +30% throughput, −150ms latency.</p>
+          <div class="hl-stack">JWT · Spring Security · ETL · @Async · MS SQL Server</div>
+        </div>
+
+        <div class="highlight-card" data-animate>
+          <div class="hl-number">03</div>
+          <div class="hl-icon">🔔</div>
+          <h3 class="hl-title">Multi-Channel Notification Engine</h3>
+          <p class="hl-desc">Centralized async notification hub: FCM V1 push, WhatsApp Business API (Aisensy), and SMTP email. Non-blocking dispatch via @Async — notification load never touches the main request thread.</p>
+          <div class="hl-stack">FCM V1 · Aisensy · SMTP · @Async · Spring Boot</div>
+        </div>
+
+        <div class="highlight-card" data-animate>
+          <div class="hl-number">04</div>
+          <div class="hl-icon">🎥</div>
+          <h3 class="hl-title">Live Video Conferencing</h3>
+          <p class="hl-desc">100MS SDK integration with dynamic per-room JWT token generation for secure access control. EdTech modules: course progress tracking, lecture completion, and YouTube Data API for auto-fetching metadata.</p>
+          <div class="hl-stack">100MS SDK · JWT · YouTube API · EdTech</div>
+        </div>
+
+        <div class="highlight-card" data-animate>
+          <div class="hl-number">05</div>
+          <div class="hl-icon">🔐</div>
+          <h3 class="hl-title">Security Hardening</h3>
+          <p class="hl-desc">Replaced legacy HQL string concatenation with parameterized queries across all modules — closed SQL injection surface entirely. Implemented @PreAuthorize-based RBAC for granular multi-tenant permission control.</p>
+          <div class="hl-stack">Spring Security · RBAC · Parameterized Queries · @PreAuthorize</div>
+        </div>
+
+        <div class="highlight-card" data-animate>
+          <div class="hl-number">06</div>
+          <div class="hl-icon">📊</div>
+          <h3 class="hl-title">Database Performance</h3>
+          <p class="hl-desc">Redesigned MS SQL Server schemas for 10+ DDD-aligned modules. Indexing strategies cut report time in half. SQL rewrites at Wipro delivered 30% query performance uplift across production workloads.</p>
+          <div class="hl-stack">MS SQL Server · DDD · Indexing · Query Optimization</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATIONS
+  ============================================================ -->
+  <section id="certifications" class="section certs-section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <div class="section-eyebrow">// credentials</div>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="certs-row" data-animate>
+        <div class="cert-card">
+          <div class="cert-logo ms">MS</div>
+          <div>
+            <div class="cert-name">Azure Fundamentals</div>
+            <div class="cert-issuer">Microsoft · AZ-900</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-logo ms">MS</div>
+          <div>
+            <div class="cert-name">Azure Data Fundamentals</div>
+            <div class="cert-issuer">Microsoft · DP-900</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-logo ggl">G</div>
+          <div>
+            <div class="cert-name">Introduction to Generative AI</div>
+            <div class="cert-issuer">Google Cloud</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-left" data-animate-left>
+          <div class="section-eyebrow">// let's connect</div>
+          <h2 class="contact-heading">Open to Work.<br><span class="contact-heading-accent">Let's Talk.</span></h2>
+          <p class="contact-sub">Backend engineering roles, interesting product teams, or challenging technical problems. Based in Mumbai — remote or hybrid welcome.</p>
+
+          <div class="contact-links">
+            <a href="mailto:vikasjaiswal794@gmail.com" class="contact-link">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">Email</div>
+                <div class="cl-value">vikasjaiswal794@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/vikasjaiswall/" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">LinkedIn</div>
+                <div class="cl-value">linkedin.com/in/vikasjaiswall</div>
+              </div>
+            </a>
+
+            <a href="https://github.com/vikas794" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.61-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.04 1.53 1.04.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.96 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85.004 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.86-2.34 4.71-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">GitHub</div>
+                <div class="cl-value">github.com/vikas794</div>
+              </div>
+            </a>
+
+            <a href="https://x.com/VikasJa09548053" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.743l7.733-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">X (Twitter)</div>
+                <div class="cl-value">@VikasJa09548053</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/918291519911" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">WhatsApp</div>
+                <div class="cl-value">+91 82915 19911</div>
+              </div>
+            </a>
+
+            <a href="https://t.me/Vikas710" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="m11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">Telegram</div>
+                <div class="cl-value">t.me/Vikas710</div>
+              </div>
+            </a>
+
+            <!-- Location: non-clickable, shows map modal on click -->
+            <div class="contact-link contact-link-location" id="locationBtn" role="button" tabindex="0" title="View on map">
+              <div class="cl-icon">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              </div>
+              <div>
+                <div class="cl-label">Location</div>
+                <div class="cl-value">Santacruz, Mumbai 400055 <span class="map-hint">↗ map</span></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="contact-right" data-animate-right>
+          <div class="github-stats-card">
+            <div class="gs-title">GitHub Activity</div>
+            <img 
+              src="https://github-readme-stats.vercel.app/api?username=vikas794&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&locale=en&hide_border=true&text_color=a0a0c0&icon_color=6c63ff&title_color=6c63ff" 
+              alt="Vikas GitHub stats"
+              class="gh-stats-img"
+              loading="lazy"
+            />
+            <img 
+              src="https://github-readme-stats.vercel.app/api/top-langs?username=vikas794&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=transparent&hide_border=true&text_color=a0a0c0&title_color=6c63ff" 
+              alt="Top languages"
+              class="gh-stats-img"
+              loading="lazy"
+            />
+            <img 
+              src="https://streak-stats.demolab.com?user=vikas794&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=8&date_format=j%20M%5B%20Y%5D&background=transparent&stroke=6c63ff&ring=6c63ff&fire=00d4aa&currStreakLabel=a0a0c0&sideLabels=a0a0c0&dates=606080&currStreakNum=e8e8f0&sideNums=e8e8f0" 
+              alt="GitHub streak"
+              class="gh-stats-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="footer-logo">[VJ]</span>
+          <span class="footer-copy">Vikas Jaiswal · Java Backend Developer</span>
+        </div>
+        <div class="footer-right">
+          Built with ❤️ &amp; hosted on <a href="https://pages.github.com" target="_blank">GitHub Pages</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MAP MODAL
+  ============================================================ -->
+  <div class="map-modal" id="mapModal" role="dialog" aria-label="Location map" aria-hidden="true">
+    <div class="map-modal-inner">
+      <button class="map-close" id="mapClose" aria-label="Close map">✕</button>
+      <div class="map-label">Santacruz, Mumbai, Maharashtra 400055</div>
+      <iframe
+        id="mapFrame"
+        class="map-frame"
+        src=""
+        data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7538.027498944637!2d72.83559!3d19.07283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9c676018b43%3A0x75f29a4205098f99!2sSantacruz%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Santacruz Mumbai map"
+      ></iframe>
+    </div>
+  </div>
+  <div class="map-overlay" id="mapOverlay"></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
